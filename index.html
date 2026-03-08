@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Brownies | Premium Decadence</title>
+  <!-- Modern Typography: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar (Fixed at top) -->
+  <nav id="navbar">
+    <div class="logo">LUXURY BROWNIES</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#order" class="btn-primary">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section with Sticky Scroll Animation -->
+  <section id="hero" class="scroll-hero">
+    <div class="sticky-container">
+      <!-- Canvas plays animation only while this section is in view -->
+      <canvas id="hero-lightpass"></canvas>
+      <div class="canvas-overlay"></div>
+
+      <!-- Animated text layers that appear during scroll -->
+      <div class="hero-text-steps">
+        <div class="step" data-step="0">
+          <h1 class="hero-title">Decadence in Every Bite</h1>
+          <p class="hero-subtitle">Handcrafted premium chocolate brownies</p>
+        </div>
+        <div class="step" data-step="1">
+          <h2 class="hero-title step-title">Luxurious Fudge</h2>
+          <p class="hero-subtitle">Melt-in-your-mouth perfection</p>
+        </div>
+        <div class="step" data-step="2">
+          <h2 class="hero-title step-title">Rich Cocoa</h2>
+          <p class="hero-subtitle">Sourced from the finest farms</p>
+        </div>
+        <div class="step" data-step="3">
+          <h2 class="hero-title step-title">Pure Indulgence</h2>
+          <p class="hero-subtitle">Experience dessert redefined</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content below the sticky hero -->
+  <main class="content">
+    <section id="menu" class="scroll-section">
+      <div class="section-content text-center">
+        <h2 class="section-title">Our Signature Varieties</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-info">
+              <h3>Classic Fudge</h3>
+              <p>Rich, dense, and exceptionally chocolatey.</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-info">
+              <h3>Salted Caramel</h3>
+              <p>Perfect balance of sweet and salty caramel swirls.</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-info">
+              <h3>Walnut Crunch</h3>
+              <p>Loaded with toasted premium walnuts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-section">
+      <div class="section-content text-center">
+        <h2 class="section-title">The Craftsmanship</h2>
+        <p class="about-text">We source only the finest single-origin cocoa and bake our brownies in small batches to
+          perfection. Every piece is an experience of pure indulgence, crafted for those who appreciate true luxury in
+          desserts.</p>
+      </div>
+    </section>
+
+    <section id="order" class="scroll-section">
+      <div class="section-content text-center">
+        <h2 class="section-title">Ready to Indulge?</h2>
+        <p class="mb-2">Experience the ultimate chocolate sensation today.</p>
+        <a href="#" class="btn-primary btn-large cta-btn">Order Fresh Brownies</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">LUXURY BROWNIES</div>
+        <p>123 Patisserie Lane, Dessert City</p>
+        <p>hello@luxurybrownies.com</p>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+        <p class="copyright">&copy; 2026 Luxury Brownies. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
